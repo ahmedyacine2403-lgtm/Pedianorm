@@ -1,0 +1,6 @@
+{
+  "name": "PediaNorm",
+  "description": "Offline trilingual (Arabic, French, English) pediatric clinical assistant for vital constants, clinical diagnosis, weight/age drug dosing, and local patient records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
